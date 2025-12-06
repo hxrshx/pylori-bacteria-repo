@@ -1,0 +1,72 @@
+
+# Large Data
+'Dataset - Raw/'
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+```
+# Dataset directories
+Dataset - Raw/
+Dataset-Patched/
+
+# Wandb logs
+wandb/
+
+# Model outputs and unnamed directories
+rcnn_unnamed/
+yolo_unnamed/
+
+# Active learning outputs (if large)
+active_learning_output/
+
+# YOLO implementation data
+YOLO_imp/data/patches/
+YOLO_imp/data/annotation/
+YOLO_imp/data/yolo_dataset/
+YOLO_imp/data/runs/
+
+# YOLO unnamed datasets
+yolo_unnamed/consensus_dataset/
+yolo_unnamed/patches2/
+yolo_unnamed/labels2/
+yolo_unnamed/runs/
+yolo_unnamed/ensemble_results/
+yolo_unnamed/yolo_training_s/
+
+# Model weights
+*.pt
+*.pth
+*.weights
+*.ckpt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# QuPath (if it contains large files)
+Qupath/
+
+# Temporary files
+temp.ipynb
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# Generated visualizations
+visualizations/
+
