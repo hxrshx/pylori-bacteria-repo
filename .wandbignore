@@ -1,0 +1,5 @@
+# Ignore the entire raw dataset folder
+Dataset - Raw/
+
+# Also ignore all SVS files
+*.svs
